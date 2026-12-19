@@ -65,6 +65,7 @@ Pass with distinction requires at least 75% of the combined maximum points from 
 - 2026-12-17 - Written examination
 - 2026-12-18 and 2026-12-21 - Main oral-examination dates
 - Mid-to-late January 2027 - Additional oral examinations; exact dates to be announced
+- 2027-01-14 - My written examination (resit), since I missed the December exams; oral examination shortly after
 
 ## Course literature
 
@@ -100,4 +101,5 @@ The course may not be included in a degree together with MATM21 Specialised Cour
 - [PLAN.md](PLAN.md) - tentative weekly course plan and review list
 - [lectures/](lectures) - lecture notes
 - [exercises/](exercises) - exercise sheets
+- [exams/](exams) - past written exams, including the December 2026 exam with solutions
 - [misc/](misc) - official and supplementary course material
